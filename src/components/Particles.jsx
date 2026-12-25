@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 // Identical settings to the original particlesJS() call.
 const CONFIG = {
   particles: {
-    number: { value: 20, density: { enable: true, value_area: 800 } },
+    number: { value: 36, density: { enable: true, value_area: 800 } },
     color: { value: ['#ffffff'] },
     shape: { type: 'circle', stroke: { width: 0, color: '#000000' }, polygon: { nb_sides: 4 }, image: { src: 'img/github.svg', width: 100, height: 100 } },
     opacity: { value: 0.8, random: true, anim: { enable: false, speed: 1, opacity_min: 0.1, sync: false } },

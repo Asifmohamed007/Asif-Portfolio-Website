@@ -101,9 +101,9 @@ main.page-wrapper-two { overflow-x: clip; }
 .slider-style-6 { position: relative; }
 .slider-style-6 .banner-inner .hero-kicker { display: block; margin-bottom: 14px; font-size: 15px; font-weight: 500; letter-spacing: 5px; text-transform: uppercase; color: #ff4a7d; }
 .slider-style-6.web-developer .banner-inner h1.fs--100,
-.slider-style-6.web-developer .banner-inner.text-center h1.fs--100 { font-size: clamp(32px, 4vw, 72px) !important; line-height: 1.15; letter-spacing: 1px; margin-bottom: 6px; }
+.slider-style-6.web-developer .banner-inner.text-center h1.fs--100 { font-size: clamp(32px, 4vw, 84px) !important; line-height: 1.15; letter-spacing: 1px; margin-bottom: 6px; }
 .slider-style-6 .banner-inner .hero-name-accent { background: linear-gradient(90deg, #ff014f, #ff6b98); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.slider-style-6 .banner-inner .hero-name-ar { font-family: 'Tajawal Name', 'Segoe UI', Tahoma, sans-serif; font-weight: 500; font-size: clamp(22px, 2.3vw, 36px); line-height: 1.5; color: #c4cfde; opacity: 0.85; margin: 0 0 18px; }
+.slider-style-6 .banner-inner .hero-name-ar { font-family: 'Tajawal Name', 'Segoe UI', Tahoma, sans-serif; font-weight: 500; font-size: clamp(22px, 2.3vw, 48px); line-height: 1.5; color: #c4cfde; opacity: 0.85; margin: 0 0 18px; }
 .slider-style-6 .banner-inner .hero-facts { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 26px; padding: 0; margin: 26px 0 0; }
 .slider-style-6 .banner-inner .hero-facts li { margin: 0; font-size: 15px; color: #a0a8b3; display: flex; align-items: center; gap: 9px; }
 .slider-style-6 .banner-inner .hero-facts li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #ff014f; box-shadow: 0 0 8px rgba(255, 1, 79, 0.7); }
@@ -122,3 +122,20 @@ main.page-wrapper-two { overflow-x: clip; }
 
 /* ---- Small pink labels: slightly lighter pink so they are easy to read (contrast 4.8:1) ---- */
 span.subtitle { color: #ff4a7d !important; }
+
+/* ---- Custom cursor (mouse users only; see Cursor.jsx) ---- */
+.cursor-dot, .cursor-ring { position: fixed; top: 0; left: 0; z-index: 10001; pointer-events: none; border-radius: 50%; opacity: 0; will-change: transform; }
+.cursor-dot { width: 8px; height: 8px; margin: -4px 0 0 -4px; background: #ff014f; box-shadow: 0 0 10px rgba(255, 1, 79, 0.8); }
+.cursor-ring { width: 36px; height: 36px; margin: -18px 0 0 -18px; border: 1.5px solid rgba(255, 1, 79, 0.55);
+  transition: width 0.25s ease, height 0.25s ease, margin 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, opacity 0.25s ease; }
+html.has-custom-cursor.cursor-visible .cursor-dot, html.has-custom-cursor.cursor-visible .cursor-ring { opacity: 1; }
+html.has-custom-cursor, html.has-custom-cursor *:not(input):not(textarea):not(select) { cursor: none !important; }
+html.has-custom-cursor input, html.has-custom-cursor textarea { cursor: text !important; }
+html.cursor-hover .cursor-ring { width: 58px; height: 58px; margin: -29px 0 0 -29px; background-color: rgba(255, 1, 79, 0.1); border-color: rgba(255, 1, 79, 0.85); }
+html.cursor-down .cursor-ring { width: 26px; height: 26px; margin: -13px 0 0 -13px; }
+html.cursor-text .cursor-dot, html.cursor-text .cursor-ring { opacity: 0 !important; }
+
+/* ---- Very narrow phones: keep "I am a Web Developer." on one line ---- */
+@media (max-width: 374px) {
+  .slider-style-6 .cd-headline, .slider-style-6 .cd-headline span, .slider-style-6 .cd-headline .cd-words-wrapper b { font-size: 22px !important; line-height: 30px !important; }
+}

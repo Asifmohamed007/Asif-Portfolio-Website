@@ -10,6 +10,7 @@ import Footer from './components/Footer.jsx';
 import ProjectModal from './components/ProjectModal.jsx';
 import BackToTop from './components/BackToTop.jsx';
 import ScrollProgress from './components/ScrollProgress.jsx';
+import Cursor from './components/Cursor.jsx';
 import useReveal from './hooks/useReveal.js';
 import usePageProtection from './hooks/usePageProtection.js';
 import { projectModals } from './data/projects.js';
@@ -21,6 +22,7 @@ export default function App() {
     <>
       <Preloader />
       <ScrollProgress />
+      <Cursor />
       <SideHeader />
       <MobileNav />
       <main className="page-wrapper-two">
