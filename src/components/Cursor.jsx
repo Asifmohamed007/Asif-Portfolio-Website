@@ -52,12 +52,16 @@ export default function Cursor() {
     const onDown = () => root.classList.add('cursor-down');
     const onUp = () => root.classList.remove('cursor-down');
     const onLeave = () => { shown = false; root.classList.remove('cursor-visible'); };
+    // A pop-up opening or closing moves the content under the pointer: reset the hover state.
+    const onModal = () => root.classList.remove('cursor-view', 'cursor-hover', 'cursor-down');
 
     window.addEventListener('mousemove', onMove, { passive: true });
     document.addEventListener('mouseover', onOver, { passive: true });
     window.addEventListener('mousedown', onDown);
     window.addEventListener('mouseup', onUp);
     root.addEventListener('mouseleave', onLeave);
+    document.addEventListener('show.bs.modal', onModal);
+    document.addEventListener('hidden.bs.modal', onModal);
     return () => {
       cancelAnimationFrame(frame);
       window.removeEventListener('mousemove', onMove);
@@ -65,6 +69,8 @@ export default function Cursor() {
       window.removeEventListener('mousedown', onDown);
       window.removeEventListener('mouseup', onUp);
       root.removeEventListener('mouseleave', onLeave);
+      document.removeEventListener('show.bs.modal', onModal);
+      document.removeEventListener('hidden.bs.modal', onModal);
       root.classList.remove('has-custom-cursor', 'cursor-visible', 'cursor-hover', 'cursor-view', 'cursor-text', 'cursor-down');
     };
   }, []);

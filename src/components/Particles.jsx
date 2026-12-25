@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-// Slow, steady drift with a gentle twinkle (speed 0.8, was 6).
+// Slow, steady drift with a gentle twinkle (speed 1.4, was 6).
 const CONFIG = {
   particles: {
     number: { value: 36, density: { enable: true, value_area: 800 } },
@@ -9,7 +9,7 @@ const CONFIG = {
     opacity: { value: 0.7, random: true, anim: { enable: true, speed: 0.4, opacity_min: 0.15, sync: false } },
     size: { value: 4, random: true, anim: { enable: false, speed: 40, size_min: 0.1, sync: false } },
     line_linked: { enable: false, distance: 150, color: '#ffffff', opacity: 0.4, width: 1 },
-    move: { enable: true, speed: 0.8, direction: 'none', random: true, straight: false, out_mode: 'out', attract: { enable: false, rotateX: 600, rotateY: 1200 } },
+    move: { enable: true, speed: 1.4, direction: 'none', random: true, straight: false, out_mode: 'out', attract: { enable: false, rotateX: 600, rotateY: 1200 } },
   },
   interactivity: {
     detect_on: 'canvas',

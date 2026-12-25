@@ -363,3 +363,20 @@ img {
   }
 }
 
+
+/*=============== PORTFOLIO THEME (dark + pink, matches the main site) ===============*/
+:root { --first-color: #212428; --text-color: #c4cfde; }
+body { background: #212428; }
+.home { background: radial-gradient(ellipse 55% 50% at 50% 55%, rgba(255, 1, 79, 0.10), rgba(255, 1, 79, 0) 70%), #212428; }
+.home_title { color: #fff; }
+.home_subtitle { color: #ff4a7d; letter-spacing: 3px; text-transform: uppercase; font-size: var(--smaller-font-size); }
+.home_description { color: #a0a8b3; }
+.home_button { background-color: #ff014f; color: #fff; box-shadow: 0 8px 24px rgba(255, 1, 79, 0.3); }
+.home_button:hover { background-color: #ff2e6b; box-shadow: 0 10px 28px rgba(255, 1, 79, 0.45); }
+.nav_link { color: #c4cfde; transition: color .3s; }
+.nav_link:hover { color: #ff4a7d; }
+.nav_toggle, .nav_close { color: #c4cfde; }
+.nav_logo img, .logo_image { filter: hue-rotate(305deg) saturate(1.4); }
+.home_shadow { background-color: rgba(255, 1, 79, 0.18); }
+.home_footer, .home_footer span { color: #878e99; }
+@media screen and (max-width: 767px) { .nav_menu { background-color: #1b1d21; box-shadow: 0 2px 12px rgba(0, 0, 0, .4); } }
