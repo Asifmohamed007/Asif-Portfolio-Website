@@ -1,16 +1,21 @@
 import { useEffect, useRef } from 'react';
 
-// Things that should make the ring grow when hovered.
-const INTERACTIVE = 'a, button, [role="button"], [data-bs-toggle], .rn-blog, label, select';
+// Things that make the ring grow when hovered.
+const INTERACTIVE = 'a, button, [role="button"], [data-bs-toggle], label, select';
+// Things that show the filled "VIEW" ring.
+const VIEWABLE = '.rn-blog';
 
 /**
- * Custom cursor for mouse users: a pink dot that follows the pointer exactly and a
- * soft ring that trails behind it and grows over links and buttons.
+ * Custom cursor for mouse users:
+ *  - a soft pink spotlight that drifts behind the pointer and lights up the background,
+ *  - a small glowing dot that follows the pointer exactly,
+ *  - a ring that trails behind, grows over links/buttons and shows "VIEW" over project cards.
  * Not used on touch devices, or when the visitor asks their device for less motion.
  */
 export default function Cursor() {
   const dot = useRef(null);
   const ring = useRef(null);
+  const glow = useRef(null);
 
   useEffect(() => {
     const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -19,24 +24,30 @@ export default function Cursor() {
 
     const root = document.documentElement;
     root.classList.add('has-custom-cursor');
-    let x = -100, y = -100, rx = -100, ry = -100, frame = 0, shown = false;
+    let x = -500, y = -500, rx = x, ry = y, gx = x, gy = y, frame = 0, shown = false;
 
     const loop = () => {
-      rx += (x - rx) * 0.18;
-      ry += (y - ry) * 0.18;
+      rx += (x - rx) * 0.2;
+      ry += (y - ry) * 0.2;
+      gx += (x - gx) * 0.08;
+      gy += (y - gy) * 0.08;
       ring.current.style.transform = `translate3d(${rx}px, ${ry}px, 0)`;
-      frame = Math.abs(x - rx) + Math.abs(y - ry) > 0.1 ? requestAnimationFrame(loop) : 0;
+      glow.current.style.transform = `translate3d(${gx}px, ${gy}px, 0)`;
+      const moving = Math.abs(x - rx) + Math.abs(y - ry) + Math.abs(x - gx) + Math.abs(y - gy) > 0.2;
+      frame = moving ? requestAnimationFrame(loop) : 0;
     };
     const onMove = (e) => {
       x = e.clientX; y = e.clientY;
       dot.current.style.transform = `translate3d(${x}px, ${y}px, 0)`;
-      if (!shown) { shown = true; rx = x; ry = y; root.classList.add('cursor-visible'); }
+      if (!shown) { shown = true; rx = gx = x; ry = gy = y; root.classList.add('cursor-visible'); }
       if (!frame) frame = requestAnimationFrame(loop);
     };
     const onOver = (e) => {
       const t = e.target;
       root.classList.toggle('cursor-text', !!t.closest('input, textarea, [contenteditable="true"]'));
-      root.classList.toggle('cursor-hover', !!t.closest(INTERACTIVE));
+      const view = !!t.closest(VIEWABLE);
+      root.classList.toggle('cursor-view', view);
+      root.classList.toggle('cursor-hover', !view && !!t.closest(INTERACTIVE));
     };
     const onDown = () => root.classList.add('cursor-down');
     const onUp = () => root.classList.remove('cursor-down');
@@ -46,21 +57,22 @@ export default function Cursor() {
     document.addEventListener('mouseover', onOver, { passive: true });
     window.addEventListener('mousedown', onDown);
     window.addEventListener('mouseup', onUp);
-    document.documentElement.addEventListener('mouseleave', onLeave);
+    root.addEventListener('mouseleave', onLeave);
     return () => {
       cancelAnimationFrame(frame);
       window.removeEventListener('mousemove', onMove);
       document.removeEventListener('mouseover', onOver);
       window.removeEventListener('mousedown', onDown);
       window.removeEventListener('mouseup', onUp);
-      document.documentElement.removeEventListener('mouseleave', onLeave);
-      root.classList.remove('has-custom-cursor', 'cursor-visible', 'cursor-hover', 'cursor-text', 'cursor-down');
+      root.removeEventListener('mouseleave', onLeave);
+      root.classList.remove('has-custom-cursor', 'cursor-visible', 'cursor-hover', 'cursor-view', 'cursor-text', 'cursor-down');
     };
   }, []);
 
   return (
     <>
-      <div className="cursor-ring" ref={ring} aria-hidden="true" />
+      <div className="cursor-glow" ref={glow} aria-hidden="true" />
+      <div className="cursor-ring" ref={ring} aria-hidden="true"><span>VIEW</span></div>
       <div className="cursor-dot" ref={dot} aria-hidden="true" />
     </>
   );
