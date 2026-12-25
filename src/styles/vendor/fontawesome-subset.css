@@ -111,14 +111,23 @@ readers do not read off random characters that represent icons */
 .fa-paint-brush::before {
   content: "\f1fc"; }
 
+.fa-globe::before {
+  content: "\f0ac"; }
+
 .fa-server::before {
   content: "\f233"; }
 
 .fa-user-tie::before {
   content: "\f508"; }
 
+.fa-language::before {
+  content: "\f1ab"; }
+
 .fa-code::before {
   content: "\f121"; }
+
+.fa-chart-line::before {
+  content: "\f201"; }
 
 .fa-phone-alt::before {
   content: "\f879"; }

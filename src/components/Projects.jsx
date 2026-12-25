@@ -14,7 +14,7 @@ export default function Projects() {
         <div className="row">
           <div className="col-lg-12">
             <div {...AOS} data-aos-delay="100" className="section-title text-center">
-              <span className="subtitle">Visit my projects and keep your feedback</span>
+              <span className="subtitle">Selected work</span>
               <h2 className="title">My Projects</h2>
             </div>
           </div>

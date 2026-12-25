@@ -12,72 +12,109 @@ export const education = [
   {
     className: "col-lg-6 col-md-12 col-12",
     subtitle: "2020 - 2024",
-    title: "Education Quality",
+    title: "Education and Training",
     items: [
       {
         icon: "fas fa-graduation-cap",
-        title: "Bachelor of Technology",
-        meta: "Jerusalem College of Engineering (2020 - 2024)",
-        description: "I have finished my undergraduate studies in information technology at Jerusalem College of Engineering, earning a B.Tech(IT). I am very excited to apply my knowledge and abilities, and I am always looking for ways to get involved in practical projects and contribute significantly to the field of computer science.",
+        title: "B.Tech in Information Technology",
+        meta: "Jerusalem College of Engineering, Chennai (2020 - 2024)",
+        description: "Bachelor of Technology in Information Technology, completed with a CGPA of 8.4.",
+      },
+      {
+        icon: "fas fa-chalkboard-teacher",
+        title: "Java Full Stack Development Course",
+        meta: "QSpiders, Velachery, Chennai (2024)",
+        description: "Completed training in Core Java, object-oriented programming, SQL and front-end development, with certificates in Front-End and SQL.",
       },
       {
         icon: "fas fa-book-open",
         title: "Schooling",
         meta: "Sri Sankara Vidyalaya Matric Hr Sec School (2007 - 2020)",
-        description: `My academic journey from Sri Sankara Vidyalaya Matric Hr Sec School, Pammal, SankarNagar.
-where I studied from kindergarten to the 12th grade, was successfully finished. Establishing a solid academic foundation, as well as fostering my personal and professional development, were made possible in large part by this institution.`,
+        description: "Completed my schooling from kindergarten to 12th grade at Sri Sankara Vidyalaya Matric Hr Sec School, Pammal, Sankar Nagar.",
       },
     ],
   },
   {
     className: "col-lg-6 col-md-12 col-12 mt_md--60 mt_sm--60",
-    subtitle: "2023 - 2024",
+    subtitle: "2023 - Present",
     title: "Experience",
     items: [
       {
         icon: "fas fa-user-tie",
-        title: "Internship",
-        meta: "Login 360 (2023)",
-        description: "I completed an internship at Login 360, a renowned training institute, where I learned the basics of Python. This experience broadened my programming skills and provided me with a deeper understanding of backend logic, enhancing my ability to build more robust and efficient applications. My knowledge of version control with Git, along with Agile methodologies, fosters efficient collaboration and continuous improvement in project development.",
+        title: "Web Developer & Data Analyst",
+        meta: "Freshqa, Doha, Qatar (Mar 2026 - Present)",
+        description: `• Designed and built Route Manager, a web app that digitizes printed route sheets for delivery drivers, with an admin dashboard and a mobile driver app.
+• Developed a live stock dashboard that shows shelf availability by branch and product across 3 delivery platforms.
+• Moved the English and Arabic e-commerce website freshqa.qa to new hosting, including DNS, SSL, email and online payments.
+• Built Python tools that turn sales, returns and stock data into Excel supply plans and reports.`,
       },
       {
-        icon: "fas fa-chalkboard-teacher",
-        title: "Qspiders Student",
-        meta: "QSpiders: Training Institute (2024 - Present)",
-        description: "As a student at QSpiders, I am currently pursuing the Java Full Stack and Advanced courses, and I am currently dedicated to furthering my knowledge in the field of development. This program is equipping me with practical skills that are crucial for success in the rapidly evolving world of technology. I am focused on enhancing my expertise and staying abreast of the latest developments to thrive in this fast-paced industry.",
+        icon: "fas fa-laptop-code",
+        title: "Web Developer",
+        meta: "Aravind Ceramics Private Limited, Tamil Nadu, India (Sep 2024 - Sep 2025)",
+        description: `• Designed, developed and maintained the group's websites, including anujtiles.com.
+• Managed SEO, domains, DNS, SSL and hosting.`,
+      },
+      {
+        icon: "fas fa-code",
+        title: "Python Internship",
+        meta: "Login 360, India (2023)",
+        description: "Practical training in Python and back-end logic.",
       },
     ],
   },
 ];
 
+// Skills, grouped by area. Shown as cards in the "Skills" tab.
 export const skills = [
   {
-    className: "col-lg-6 col-md-6 col-12",
-    subtitle: "Features",
-    title: "Web Development Skills",
-    // percent = label shown, width = bar length, duration/delay = reveal animation
-    bars: [
-      { name: "HTML / CSS", percent: "90%", width: "90%", duration: "0.5s", delay: ".3s" },
-      { name: "Bootstrap Framework", percent: "95%", width: "95%", duration: "0.6s", delay: ".4s" },
-      { name: "JAVASCRIPT", percent: "70%", width: "70%", duration: "0.8s", delay: ".6s" },
-      { name: "React JS", percent: "70%", width: "70%", duration: "0.9s", delay: ".7s" },
-      { name: "SQL", percent: "80%", width: "80%", duration: "0.7s", delay: ".5s" },
-      { name: "JAVA", percent: "70%", width: "70%", duration: "0.7s", delay: ".5s" },
-      { name: "FireBase / Netlify", percent: "95%", width: "95%", duration: "0.9s", delay: ".7s" },
-      { name: "Git & GitHub", percent: "90%", width: "90%", duration: "0.9s", delay: ".7s" },
+    className: "col-lg-6 col-md-12 col-12",
+    subtitle: "Development",
+    title: "Technical Skills",
+    items: [
+      {
+        icon: "fas fa-code",
+        title: "Front-end",
+        meta: "",
+        description: "React.js, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap, PWA",
+      },
+      {
+        icon: "fas fa-database",
+        title: "Back-end and databases",
+        meta: "",
+        description: "Core Java, OOP, SQL, PostgreSQL, Supabase, MySQL, MongoDB, REST APIs",
+      },
+      {
+        icon: "fas fa-chart-line",
+        title: "Data",
+        meta: "",
+        description: "Python, Pandas, Excel, Google Sheets, Apps Script, dashboards, KPI reporting",
+      },
     ],
   },
   {
-    className: "col-lg-6 col-md-6 col-12 mt_sm--60",
-    subtitle: "Features",
-    title: "Designing Skills",
-    // percent = label shown, width = bar length, duration/delay = reveal animation
-    bars: [
-      { name: "Web Designing", percent: "85%", width: "85%", duration: "0.5s", delay: ".3s" },
-      { name: "Adobe PhotoShop", percent: "90%", width: "90%", duration: "0.6s", delay: ".4s" },
-      { name: "Canva", percent: "90%", width: "90%", duration: "0.7s", delay: ".5s" },
-      { name: "Wix Studio", percent: "90%", width: "90%", duration: "0.9s", delay: ".7s" },
-      { name: "Figma", percent: "70%", width: "70%", duration: "0.9s", delay: ".7s" },
+    className: "col-lg-6 col-md-12 col-12 mt_md--60 mt_sm--60",
+    subtitle: "Web, design and languages",
+    title: "Other Skills",
+    items: [
+      {
+        icon: "fas fa-globe",
+        title: "CMS and SEO",
+        meta: "",
+        description: "WordPress, Elementor Pro, WooCommerce, technical SEO, schema markup, Search Console, Cloudflare",
+      },
+      {
+        icon: "fas fa-paint-brush",
+        title: "Design",
+        meta: "",
+        description: "Figma, UI/UX design, wireframing, Adobe Photoshop, Canva",
+      },
+      {
+        icon: "fas fa-language",
+        title: "Languages",
+        meta: "",
+        description: "Tamil (native), English (professional), Malayalam (limited working), Hindi (elementary)",
+      },
     ],
   },
 ];
@@ -90,25 +127,25 @@ export const certifications = [
     items: [
       {
         icon: "fas fa-code",
-        title: "Basics To Advance Of HTML/CSS for Beginners",
+        title: "HTML and CSS: Basics to Advanced",
         meta: "OpenWeaver",
         description: "This certification introduced me to the fundamentals of HTML and CSS, providing a strong foundation for web development.",
       },
       {
         icon: "fas fa-bug",
-        title: "Software Testing Certification",
+        title: "Software Testing",
         meta: "NPTEL Online Certification",
         description: "This course covered various aspects of software testing, including testing methodologies, tools, and best practices.",
       },
       {
         icon: "fab fa-css3",
-        title: "Advance HTML and CSS Certification",
-        meta: "UDEMY",
+        title: "Advanced HTML and CSS",
+        meta: "Udemy",
         description: "Completed a comprehensive course on HTML and CSS, covering both basic and advanced topics to enhance web design skills.",
       },
       {
         icon: "fas fa-laptop-code",
-        title: "Building Responsive Landing Page",
+        title: "Building Responsive Landing Pages",
         meta: "Geekster",
         description: "Learned to create responsive landing pages using HTML and CSS, focusing on best practices for responsive design.",
       },
@@ -121,26 +158,26 @@ export const certifications = [
     items: [
       {
         icon: "fab fa-js-square",
-        title: "Mastering JavaScript Fundamentals",
+        title: "JavaScript Fundamentals",
         meta: "Geekster",
         description: "Covered advanced JavaScript concepts, including ES6 features and asynchronous programming, to build interactive web applications.",
       },
       {
         icon: "fas fa-server",
-        title: "SQL Certification Course",
-        meta: "Basic to Advanced",
+        title: "SQL",
+        meta: "Geekster (2024)",
         description: "Completed a course on SQL, covering essential topics for database management and querying.",
       },
       {
         icon: "fas fa-database",
         title: "MongoDB: The Complete Developers Course",
-        meta: "UDEMY",
+        meta: "Udemy",
         description: "Learned to work with MongoDB, focusing on database design, querying, and integration with modern web applications.",
       },
       {
         icon: "fas fa-cogs",
-        title: "ReactJS - The Complete Course",
-        meta: "UDEMY",
+        title: "ReactJS: The Complete Course",
+        meta: "Udemy",
         description: "This course covered all aspects of ReactJS, from basics to advanced concepts, including building a calculator application.",
       },
     ],
@@ -156,7 +193,7 @@ export const interests = [
       {
         icon: "fas fa-volleyball-ball",
         title: "Handball",
-        meta: "State Player and proudly secured 1st place in my college.",
+        meta: "State-level player and first place in college",
         description: "I have a deep passion for handball, having secured the runner-up position in my third year of college and first place in my final year. I am also proud to have been a State-level player during my school years.",
       },
       {

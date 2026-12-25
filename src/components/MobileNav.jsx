@@ -70,7 +70,7 @@ export default function MobileNav() {
                 </button>
               </div>
             </div>
-            <p className="discription">Hi ASIF here...</p>
+            <p className="discription">Web Developer &amp; Data Analyst</p>
           </div>
           <div className="content">
             <ul className="primary-menu nav nav-pills onepagenav">

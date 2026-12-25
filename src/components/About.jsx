@@ -10,7 +10,7 @@ export default function About() {
         <div className="row">
           <div className="col-lg-12">
             <div className="section-title text-center" {...AOS} data-aos-delay="100">
-              <span className="subtitle">Features</span>
+              <span className="subtitle">About</span>
               <h2 className="title">About Me</h2>
             </div>
           </div>

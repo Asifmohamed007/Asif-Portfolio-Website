@@ -10,4 +10,7 @@ const root = document.getElementById('root');
 if (root.hasChildNodes()) hydrateRoot(root, <App />); // production: HTML was prerendered
 else createRoot(root).render(<App />);                // `npm run dev`
 
-AOS.init();
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+AOS.init({ disable: reduceMotion });
+// Cards inside a Resume tab are hidden until the tab opens; re-measure so they animate in.
+document.addEventListener('shown.bs.tab', () => AOS.refresh());

@@ -11,49 +11,16 @@ function ResumeColumn({ column }) {
         {column.subtitle && <span className="subtitle">{column.subtitle}</span>}
         {column.title && <h4 className="maintitle">{column.title}</h4>}
         <div className="experience-list">
-          {column.items.map((item) => (
-            <div className="resume-single-list" key={item.title}>
+          {column.items.map((item, i) => (
+            <div className="resume-single-list" key={item.title} data-aos="fade-up" data-aos-duration="500" data-aos-once="true" data-aos-delay={String(100 + i * 100)}>
               <div className="inner">
                 <div className="heading">
                   <div className="title">
                     <h4><i className={item.icon} aria-hidden="true"></i>{`${NBSP} ${item.title}`}</h4>
-                    <span>{item.meta}</span>
+                    {item.meta && <span>{item.meta}</span>}
                   </div>
                 </div>
                 <p className="description"><RichText text={item.description} /></p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function SkillColumn({ group }) {
-  return (
-    <div className={group.className}>
-      <div className="progress-wrapper">
-        <div className="content">
-          <span className="subtitle">{group.subtitle}</span>
-          <h4 className="maintitle">{group.title}</h4>
-          {group.bars.map((bar) => (
-            <div className="progress-charts" key={bar.name}>
-              <h6 className="heading heading-h6">{bar.name}</h6>
-              <div className="progress">
-                <div
-                  className="progress-bar wow fadeInLeft"
-                  data-wow-duration={bar.duration}
-                  data-wow-delay={bar.delay}
-                  role="progressbar"
-                  style={{ width: bar.width }}
-                  aria-valuenow={parseInt(bar.percent, 10)}
-                  aria-valuemin="0"
-                  aria-valuemax="100"
-                  aria-label={bar.name}
-                >
-                  <span className="percent-label">{bar.percent}</span>
-                </div>
               </div>
             </div>
           ))}
@@ -85,8 +52,8 @@ export default function Resume({ children }) {
       <div className="container">
         <div className="row">
           <div className="col-lg-12">
-            <div className="section-title text-center">
-              <span className="subtitle">I&apos;m a Fresher</span>
+            <div className="section-title text-center" data-aos="fade-up" data-aos-duration="500" data-aos-once="true" data-aos-delay="100">
+              <span className="subtitle">Experience and Skills</span>
               <a href={person.resume}>
                 <h2 className="title">My Resume</h2> <br />
                 <i className="fas fa-search" aria-hidden="true"></i>{`${NBSP} Click to View / Download ${NBSP}`}<i className="fas fa-download" aria-hidden="true"></i>
@@ -119,7 +86,7 @@ export default function Resume({ children }) {
                 {education.map((c) => <ResumeColumn key={c.title} column={c} />)}
               </Pane>
               <Pane id="professional" className="tab-pane fade ">
-                {skills.map((g) => <SkillColumn key={g.title} group={g} />)}
+                {skills.map((c) => <ResumeColumn key={c.title} column={c} />)}
               </Pane>
               <Pane id="certifications" className="tab-pane fade">
                 {certifications.map((c) => <ResumeColumn key={c.title} column={c} />)}

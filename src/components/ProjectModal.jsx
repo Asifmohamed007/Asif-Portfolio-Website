@@ -4,6 +4,7 @@ import Img from './Img.jsx';
 import RichText from './RichText.jsx';
 
 function Gallery({ images }) {
+  if (!images.length) return null;
   return (
     <div className="container">
       <div className="row">
@@ -29,7 +30,7 @@ function Entry({ project }) {
           <>
             <center>
               <a href={project.link} target="_blank" rel="noopener">
-                <h2 className="title"></h2> Click to View My Project <Icon name="arrow-right" />
+                <h2 className="title"></h2> View the project <Icon name="arrow-right" />
               </a>
             </center>
             <p></p>

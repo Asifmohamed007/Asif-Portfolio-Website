@@ -73,7 +73,7 @@ function ContactForm() {
       </div>
       <div className="col-lg-12">
         <div className="form-group">
-          <label htmlFor="subject">subject</label>
+          <label htmlFor="subject">Subject</label>
           <input className="form-control form-control-sm" id="subject" name={FIELDS[3]} type="text" required />
         </div>
       </div>
@@ -100,7 +100,7 @@ export default function Contact() {
       <div className="container">
         <div className="row">
           <div className="col-lg-12">
-            <div className="section-title text-center">
+            <div className="section-title text-center" data-aos="fade-up" data-aos-duration="500" data-aos-once="true" data-aos-delay="100">
               <span className="subtitle">Contact</span>
               <h2 className="title">Get in touch with me</h2>
             </div>
@@ -108,17 +108,18 @@ export default function Contact() {
         </div>
 
         <div className="row mt--50 mt_md--40 mt_sm--40 mt-contact-sm">
-          <div className="col-lg-5">
+          <div className="col-lg-5" data-aos="fade-up" data-aos-duration="500" data-aos-once="true" data-aos-delay="200">
             <div className="contact-about-area">
               <div className="thumbnail">
-                <Img image={contactImage} alt="Contact Asif Mohamed Mohideen" />
+                <Img image={contactImage} alt="Asif Mohamed Mohideen, open to new roles in Doha, Qatar" />
               </div>
               <div className="title-area">
                 <h4 className="title">{person.name}</h4>
                 <span>{person.role}</span>
               </div>
               <div className="description">
-                <p>I&apos;m willing to work as a freelancer.You can contact me via </p>
+                <p>I am open to new roles and freelance projects. You can contact me by:</p>
+                <span className="mail">Location: {person.location}</span>
                 <span className="mail">Email: <a href={`mailto:${person.email}`}>{`${person.email} ${NBSP}`}<i className="fas fa-envelope" aria-hidden="true"></i></a></span>
                 <span className="mail">Phone Number: <a href={`tel:${person.phone}`}>{`${person.phoneDisplay} ${NBSP}`}<i className="fas fa-phone-alt" aria-hidden="true"></i></a></span>
                 <span className="mail">Resume: <a href={person.resume}>{`Download ${NBSP}`}<i className="fas fa-download" aria-hidden="true"></i></a></span>
@@ -134,7 +135,7 @@ export default function Contact() {
               </div>
             </div>
           </div>
-          <div data-aos-delay="600" className="col-lg-7 contact-input">
+          <div data-aos="fade-up" data-aos-duration="500" data-aos-once="true" data-aos-delay="300" className="col-lg-7 contact-input">
             <div className="contact-form-wrapper">
               <div className="introduce">
                 <ContactForm />

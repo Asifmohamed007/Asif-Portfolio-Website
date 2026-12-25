@@ -16,20 +16,8 @@
   "height": 1080
  },
  "contact/contact.webp": {
-  "width": 500,
-  "height": 342
- },
- "projects/spotstar-login.webp": {
-  "width": 1919,
-  "height": 911
- },
- "projects/spotstar-3.webp": {
-  "width": 1898,
-  "height": 909
- },
- "projects/spotstar-5.webp": {
-  "width": 1919,
-  "height": 910
+  "width": 1000,
+  "height": 684
  },
  "projects/shopsy-main.webp": {
   "width": 1919,
@@ -67,18 +55,6 @@
   "width": 1898,
   "height": 955
  },
- "projects/gaming-portfolio-1.webp": {
-  "width": 1920,
-  "height": 946
- },
- "projects/gaming-portfolio-3.webp": {
-  "width": 1920,
-  "height": 951
- },
- "projects/gaming-portfolio-4.webp": {
-  "width": 1920,
-  "height": 949
- },
  "projects/bike-bazaar-1.webp": {
   "width": 1903,
   "height": 952
@@ -110,5 +86,25 @@
  "projects/school-registration-3.webp": {
   "width": 1024,
   "height": 576
+ },
+ "projects/route-manager.webp": {
+  "width": 1780,
+  "height": 1002
+ },
+ "projects/zer06-home.webp": {
+  "width": 1280,
+  "height": 808
+ },
+ "projects/physique24-home.webp": {
+  "width": 1280,
+  "height": 808
+ },
+ "projects/physique24-week.webp": {
+  "width": 1280,
+  "height": 800
+ },
+ "projects/physique24-plan.webp": {
+  "width": 1280,
+  "height": 800
  }
 }

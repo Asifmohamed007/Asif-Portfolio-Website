@@ -9,6 +9,7 @@ import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
 import ProjectModal from './components/ProjectModal.jsx';
 import BackToTop from './components/BackToTop.jsx';
+import ScrollProgress from './components/ScrollProgress.jsx';
 import useReveal from './hooks/useReveal.js';
 import usePageProtection from './hooks/usePageProtection.js';
 import { projectModals } from './data/projects.js';
@@ -19,6 +20,7 @@ export default function App() {
   return (
     <>
       <Preloader />
+      <ScrollProgress />
       <SideHeader />
       <MobileNav />
       <main className="page-wrapper-two">
@@ -29,8 +31,8 @@ export default function App() {
           <Contact />
         </Resume>
         <Footer />
-        <ProjectModal id="gnc" label="Own projects" projects={projectModals.gnc} />
-        <ProjectModal id="coming" label="College projects" projects={projectModals.coming} />
+        <ProjectModal id="gnc" label="Recent projects" projects={projectModals.gnc} />
+        <ProjectModal id="coming" label="Earlier and college projects" projects={projectModals.coming} />
         <BackToTop />
       </main>
     </>

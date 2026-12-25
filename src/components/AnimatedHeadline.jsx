@@ -7,7 +7,7 @@ const HOLD_MS = 1500;     // a word stays fully visible
 
 const swing = (p) => 0.5 - Math.cos(p * Math.PI) / 2; // jQuery's default easing
 
-/** "I am a Developer. / Frontender. / ..." with the clipping reveal animation. */
+/** "I am a Web Developer. / Data Analyst. / ..." with the clipping reveal animation. */
 function AnimatedHeadline({ words }) {
   const wrapperRef = useRef(null);
 
