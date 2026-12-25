@@ -114,7 +114,7 @@ export default function Contact() {
                 <Img image={contactImage} alt="Asif Mohamed Mohideen, open to new roles in Doha, Qatar" />
               </div>
               <div className="title-area">
-                <h4 className="title">{person.name}</h4>
+                <h3 className="title h4">{person.name}</h3>
                 <span>{person.role}</span>
               </div>
               <div className="description">

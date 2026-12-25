@@ -141,9 +141,6 @@ readers do not read off random characters that represent icons */
 .fa-bug::before {
   content: "\f188"; }
 
-.fa-search::before {
-  content: "\f002"; }
-
 .fa-chalkboard-teacher::before {
   content: "\f51c"; }
 

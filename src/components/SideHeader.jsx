@@ -14,7 +14,7 @@ export default function SideHeader() {
       <header className="rn-header-area d-flex align-items-start flex-column left-header-style">
         <div className="logo-area">
           <a href="/" aria-label="Asif Mohamed - home">
-            <Img image={logos.large} alt="Asif Mohamed Mohideen" priority />
+            <span className="avatar-ring"><Img image={logos.large} alt="Asif Mohamed Mohideen" priority /></span>
           </a>
         </div>
         <nav id="sideNavs" className="mainmenu-nav navbar-example2 onepagenav" aria-label="Main">

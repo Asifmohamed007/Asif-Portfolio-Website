@@ -38,49 +38,178 @@
 
   <!-- Structured data: tells Google who this site is about -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://asifmohamed-portfolio.netlify.app/#person",
-        "name": "Asif Mohamed Mohideen",
-        "alternateName": "Asif Mohamed",
-        "url": "https://asifmohamed-portfolio.netlify.app/",
-        "image": "https://asifmohamed-portfolio.netlify.app/icon-512.png",
-        "jobTitle": "Web Developer & Data Analyst",
-        "email": "mailto:asifmohamed.r@gmail.com",
-        "telephone": "+974-30467269",
-        "address": { "@type": "PostalAddress", "addressLocality": "Doha", "addressCountry": "QA" },
-        "alumniOf": [
-          { "@type": "CollegeOrUniversity", "name": "Jerusalem College of Engineering" },
-          { "@type": "HighSchool", "name": "Sri Sankara Vidyalaya Matric Hr Sec School" }
-        ],
-        "knowsAbout": ["React", "Next.js", "TypeScript", "JavaScript", "HTML", "CSS", "Tailwind CSS", "Supabase", "PostgreSQL", "SQL", "Python", "Pandas", "Excel", "Data Analysis", "Dashboards", "WordPress", "SEO", "UI/UX Design", "Figma"],
-        "sameAs": [
-          "https://www.linkedin.com/in/asif-mohamed-r",
-          "https://github.com/Asifmohamed007",
-          "https://www.instagram.com/___.a.s.i.f.___"
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://asifmohamed-portfolio.netlify.app/#person",
+      "name": "Asif Mohamed Mohideen",
+      "alternateName": "Asif Mohamed",
+      "url": "https://asifmohamed-portfolio.netlify.app/",
+      "image": "https://asifmohamed-portfolio.netlify.app/icon-512.png",
+      "jobTitle": "Web Developer & Data Analyst",
+      "email": "mailto:asifmohamed.r@gmail.com",
+      "telephone": "+974-30467269",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Doha",
+        "addressCountry": "QA"
       },
-      {
-        "@type": "WebSite",
-        "@id": "https://asifmohamed-portfolio.netlify.app/#website",
-        "url": "https://asifmohamed-portfolio.netlify.app/",
-        "name": "Asif Mohamed - Portfolio",
-        "inLanguage": "en",
-        "publisher": { "@id": "https://asifmohamed-portfolio.netlify.app/#person" }
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Jerusalem College of Engineering"
+        },
+        {
+          "@type": "HighSchool",
+          "name": "Sri Sankara Vidyalaya Matric Hr Sec School"
+        }
+      ],
+      "knowsAbout": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Tailwind CSS",
+        "Supabase",
+        "PostgreSQL",
+        "SQL",
+        "Python",
+        "Pandas",
+        "Excel",
+        "Data Analysis",
+        "Dashboards",
+        "WordPress",
+        "SEO",
+        "UI/UX Design",
+        "Figma"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/asif-mohamed-r",
+        "https://github.com/Asifmohamed007",
+        "https://www.instagram.com/___.a.s.i.f.___"
+      ],
+      "description": "Web developer and data analyst in Doha, Qatar, building websites, web apps and dashboards with React, Next.js, Python and SQL.",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Freshqa",
+        "url": "https://freshqa.qa/"
       },
-      {
-        "@type": "ProfilePage",
-        "@id": "https://asifmohamed-portfolio.netlify.app/#profile",
-        "url": "https://asifmohamed-portfolio.netlify.app/",
-        "name": "Asif Mohamed Mohideen | Web Developer & Data Analyst in Doha, Qatar",
-        "isPartOf": { "@id": "https://asifmohamed-portfolio.netlify.app/#website" },
-        "mainEntity": { "@id": "https://asifmohamed-portfolio.netlify.app/#person" }
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Web Developer & Data Analyst",
+        "occupationLocation": {
+          "@type": "City",
+          "name": "Doha, Qatar"
+        },
+        "skills": "React, Next.js, TypeScript, JavaScript, Python, SQL, WordPress, SEO, UI/UX design"
+      },
+      "knowsLanguage": [
+        "Tamil",
+        "English",
+        "Malayalam",
+        "Hindi"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://asifmohamed-portfolio.netlify.app/#website",
+      "url": "https://asifmohamed-portfolio.netlify.app/",
+      "name": "Asif Mohamed - Portfolio",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://asifmohamed-portfolio.netlify.app/#person"
       }
-    ]
-  }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://asifmohamed-portfolio.netlify.app/#profile",
+      "url": "https://asifmohamed-portfolio.netlify.app/",
+      "name": "Asif Mohamed Mohideen | Web Developer & Data Analyst in Doha, Qatar",
+      "isPartOf": {
+        "@id": "https://asifmohamed-portfolio.netlify.app/#website"
+      },
+      "mainEntity": {
+        "@id": "https://asifmohamed-portfolio.netlify.app/#person"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://asifmohamed-portfolio.netlify.app/#projects",
+      "name": "Projects by Asif Mohamed Mohideen",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Freshqa website",
+            "url": "https://freshqa.qa/",
+            "description": "Bilingual e-commerce website in Qatar: hosting migration, maintenance and SEO.",
+            "creator": {
+              "@id": "https://asifmohamed-portfolio.netlify.app/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Anuj Tiles website",
+            "url": "https://www.anujtiles.com/",
+            "description": "Company website for a tile brand, built from scratch including content and SEO.",
+            "creator": {
+              "@id": "https://asifmohamed-portfolio.netlify.app/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "RJM Tiles website",
+            "url": "https://www.rjmtiles.com/",
+            "description": "Tile company website, built from scratch including content and SEO.",
+            "creator": {
+              "@id": "https://asifmohamed-portfolio.netlify.app/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Aravind Group of Companies website",
+            "url": "https://aravindceramics.com/",
+            "description": "Corporate group website, built from scratch including content and SEO.",
+            "creator": {
+              "@id": "https://asifmohamed-portfolio.netlify.app/#person"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "CreativeWork",
+            "name": "Physique 24",
+            "url": "https://physique24.netlify.app",
+            "description": "Multi-user fitness tracking web app with a 24-week plan.",
+            "creator": {
+              "@id": "https://asifmohamed-portfolio.netlify.app/#person"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <!-- Made and deployed by Asif Mohamed Mohideen - https://asifmohamed-portfolio.netlify.app - please don't copy without permission. -->

@@ -1,3 +1,4 @@
+import Icon from './Icon.jsx';
 import RichText from './RichText.jsx';
 import { certifications, education, interests, skills, tabs } from '../data/resume.js';
 import { person } from '../data/site.js';
@@ -9,7 +10,7 @@ function ResumeColumn({ column }) {
     <div className={column.className}>
       <div className="content">
         {column.subtitle && <span className="subtitle">{column.subtitle}</span>}
-        {column.title && <h4 className="maintitle">{column.title}</h4>}
+        {column.title && <h3 className="maintitle h4">{column.title}</h3>}
         <div className="experience-list">
           {column.items.map((item, i) => (
             <div className="resume-single-list" key={item.title} data-aos="fade-up" data-aos-duration="500" data-aos-once="true" data-aos-delay={String(100 + i * 100)}>
@@ -54,10 +55,15 @@ export default function Resume({ children }) {
           <div className="col-lg-12">
             <div className="section-title text-center" data-aos="fade-up" data-aos-duration="500" data-aos-once="true" data-aos-delay="100">
               <span className="subtitle">Experience and Skills</span>
-              <a href={person.resume}>
-                <h2 className="title">My Resume</h2> <br />
-                <i className="fas fa-search" aria-hidden="true"></i>{`${NBSP} Click to View / Download ${NBSP}`}<i className="fas fa-download" aria-hidden="true"></i>
-              </a>
+              <h2 className="title">My Resume</h2>
+              <div className="resume-actions">
+                <a className="rn-btn" href={person.resume} target="_blank" rel="noopener">
+                  <span>VIEW RESUME</span><Icon name="eye" />
+                </a>
+                <a className="rn-btn" href={person.resume} download="Asif-Mohamed-Mohideen-Resume.pdf">
+                  <span>DOWNLOAD PDF</span><Icon name="download" />
+                </a>
+              </div>
             </div>
           </div>
         </div>

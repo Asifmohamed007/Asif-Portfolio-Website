@@ -32,6 +32,7 @@ export default function App() {
         </Resume>
         <Footer />
         <ProjectModal id="gnc" label="Recent projects" projects={projectModals.gnc} />
+        <ProjectModal id="work" label="Company websites" projects={projectModals.work} />
         <ProjectModal id="coming" label="Earlier and college projects" projects={projectModals.coming} />
         <BackToTop />
       </main>

@@ -2,7 +2,7 @@
 // Line breaks inside a description become <br>, **text** becomes bold.
 
 export const tabs = [
-  { id: "education", label: "Education", icon: "fas fa-graduation-cap" },
+  { id: "education", label: "Experience & Education", icon: "fas fa-user-tie" },
   { id: "professional", label: "Skills", icon: "fas fa-cogs" },
   { id: "certifications", label: "Certifications", icon: "fas fa-trophy" },
   { id: "interests", label: "Interests", icon: "fas fa-book" },
@@ -11,31 +11,6 @@ export const tabs = [
 export const education = [
   {
     className: "col-lg-6 col-md-12 col-12",
-    subtitle: "2020 - 2024",
-    title: "Education and Training",
-    items: [
-      {
-        icon: "fas fa-graduation-cap",
-        title: "B.Tech in Information Technology",
-        meta: "Jerusalem College of Engineering, Chennai (2020 - 2024)",
-        description: "Bachelor of Technology in Information Technology, completed with a CGPA of 8.4.",
-      },
-      {
-        icon: "fas fa-chalkboard-teacher",
-        title: "Java Full Stack Development Course",
-        meta: "QSpiders, Velachery, Chennai (2024)",
-        description: "Completed training in Core Java, object-oriented programming, SQL and front-end development, with certificates in Front-End and SQL.",
-      },
-      {
-        icon: "fas fa-book-open",
-        title: "Schooling",
-        meta: "Sri Sankara Vidyalaya Matric Hr Sec School (2007 - 2020)",
-        description: "Completed my schooling from kindergarten to 12th grade at Sri Sankara Vidyalaya Matric Hr Sec School, Pammal, Sankar Nagar.",
-      },
-    ],
-  },
-  {
-    className: "col-lg-6 col-md-12 col-12 mt_md--60 mt_sm--60",
     subtitle: "2023 - Present",
     title: "Experience",
     items: [
@@ -60,6 +35,31 @@ export const education = [
         title: "Python Internship",
         meta: "Login 360, India (2023)",
         description: "Practical training in Python and back-end logic.",
+      },
+    ],
+  },
+  {
+    className: "col-lg-6 col-md-12 col-12 mt_md--60 mt_sm--60",
+    subtitle: "2020 - 2024",
+    title: "Education and Training",
+    items: [
+      {
+        icon: "fas fa-graduation-cap",
+        title: "B.Tech in Information Technology",
+        meta: "Jerusalem College of Engineering, Chennai (2020 - 2024)",
+        description: "Bachelor of Technology in Information Technology, completed with a CGPA of 8.4.",
+      },
+      {
+        icon: "fas fa-chalkboard-teacher",
+        title: "Java Full Stack Development Course",
+        meta: "QSpiders, Velachery, Chennai (2024)",
+        description: "Completed training in Core Java, object-oriented programming, SQL and front-end development, with certificates in Front-End and SQL.",
+      },
+      {
+        icon: "fas fa-book-open",
+        title: "Schooling",
+        meta: "Sri Sankara Vidyalaya Matric Hr Sec School (2007 - 2020)",
+        description: "Completed my schooling from kindergarten to 12th grade at Sri Sankara Vidyalaya Matric Hr Sec School, Pammal, Sankar Nagar.",
       },
     ],
   },

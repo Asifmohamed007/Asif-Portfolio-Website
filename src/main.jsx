@@ -14,3 +14,6 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').match
 AOS.init({ disable: reduceMotion });
 // Cards inside a Resume tab are hidden until the tab opens; re-measure so they animate in.
 document.addEventListener('shown.bs.tab', () => AOS.refresh());
+// While a project pop-up is open, keep the page behind it still.
+document.addEventListener('show.bs.modal', () => { document.documentElement.style.overflow = 'hidden'; });
+document.addEventListener('hidden.bs.modal', () => { document.documentElement.style.overflow = ''; });

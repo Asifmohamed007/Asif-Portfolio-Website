@@ -4,7 +4,10 @@ export const SITE_URL = 'https://asifmohamed-portfolio.netlify.app';
 
 export const person = {
   name: 'Asif Mohamed Mohideen',
-  heroName: 'ASIF MOHAMED',
+  heroFirstName: 'ASIF MOHAMED',
+  heroLastName: 'MOHIDEEN',
+  // Shown under the English name. After changing it, run `npm run icons` to rebuild the Arabic font.
+  nameArabic: 'آصف محمد محي الدين',
   role: 'Web Developer & Data Analyst',
   email: 'asifmohamed.r@gmail.com',
   phone: '+97430467269',

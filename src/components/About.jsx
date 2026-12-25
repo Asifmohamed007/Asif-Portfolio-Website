@@ -29,7 +29,7 @@ export default function About() {
                     <Icon name={s.icon} />
                   </div>
                   <div className="content">
-                    <h4 className="title"><a href="#">{s.title}</a></h4>
+                    <h3 className="title h4"><a href="#">{s.title}</a></h3>
                     <p className="description">{s.description}</p>
                     <a className="read-more-button" href="#" aria-label={s.title} tabIndex={-1}></a>
                   </div>

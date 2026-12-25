@@ -27,14 +27,11 @@ function Entry({ project }) {
         <Img image={project.hero} alt={project.hero.alt} className="img-fluid modal-feat-img" lazy={project.hero.lazy} />
         <p><RichText text={project.body} /></p>
         {project.link && (
-          <>
-            <center>
-              <a href={project.link} target="_blank" rel="noopener">
-                <h2 className="title"></h2> View the project <Icon name="arrow-right" />
-              </a>
-            </center>
-            <p></p>
-          </>
+          <div className="project-link">
+            <a className="rn-btn" href={project.link} target="_blank" rel="noopener">
+              <span>VIEW LIVE PROJECT</span><Icon name="external-link" />
+            </a>
+          </div>
         )}
         {project.galleryInsideDetails && <Gallery images={project.gallery} />}
       </div>
@@ -47,12 +44,13 @@ function Entry({ project }) {
 export default function ProjectModal({ id, projects, label }) {
   return (
     <div className="modal fade" id={id} tabIndex={-1} role="dialog" aria-hidden="true" aria-label={label}>
+      <button type="button" className="modal-close-float" data-bs-dismiss="modal" aria-label="Close" title="Close">
+        <Icon name="x" />
+      </button>
       <div className="modal-dialog modal-dialog-centered modal-news" role="document">
         <div className="modal-content">
           <div className="modal-header">
-            <button type="button" className="close" data-bs-dismiss="modal" aria-label="Close">
-              <span aria-hidden="true"><Icon name="x" /></span>
-            </button>
+            
           </div>
           {projects.map((p, i) => (
             <Fragment key={p.title}>

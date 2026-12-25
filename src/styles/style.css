@@ -16320,14 +16320,16 @@ span.sr-only {
 .contact-about-area .title-area {
   margin-bottom: 15px;
 }
-.contact-about-area .title-area h4.title {
+.contact-about-area .title-area h4.title,
+.contact-about-area .title-area h3.title {
   font-size: 29px;
   line-height: 44px;
   color: var(--color-light);
   margin-bottom: 9px;
 }
 @media only screen and (max-width: 479px) {
-  .contact-about-area .title-area h4.title {
+  .contact-about-area .title-area h4.title,
+.contact-about-area .title-area h3.title {
     font-size: 20px;
   }
 }
@@ -19299,7 +19301,8 @@ body.white-version .popup-mobile-menu .primary-menu .has-droupdown .submenu {
   background: var(--gradient-box-w);
   box-shadow: var(--shadow-white-3);
 }
-.white-version .rn-contact-area .contact-about-area .title-area h4.title {
+.white-version .rn-contact-area .contact-about-area .title-area h4.title,
+.white-version .rn-contact-area .contact-about-area .title-area h3.title {
   color: var(--color-heading-wv);
 }
 .white-version .rn-contact-area .contact-about-area .title-area span {

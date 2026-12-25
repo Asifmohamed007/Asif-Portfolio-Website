@@ -106,5 +106,21 @@
  "projects/physique24-plan.webp": {
   "width": 1280,
   "height": 800
+ },
+ "projects/freshqa-home.webp": {
+  "width": 1280,
+  "height": 808
+ },
+ "projects/rjm-tiles-home.webp": {
+  "width": 1280,
+  "height": 808
+ },
+ "projects/aravind-group-home.webp": {
+  "width": 1280,
+  "height": 808
+ },
+ "projects/card-company-websites.webp": {
+  "width": 1620,
+  "height": 1080
  }
 }

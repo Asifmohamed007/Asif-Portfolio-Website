@@ -60,3 +60,12 @@ await build({
   fonts: [['bootstrap-icons', nm('bootstrap-icons/font/fonts/bootstrap-icons.woff2'), 'bootstrap-icons.subset.woff2']],
 });
 console.log('icons:', fa.join(' '));
+
+// ---- Arabic name font: Tajawal, cut down to only the letters used in the name ----
+const siteJs = readFileSync(join(root, 'src/data/site.js'), 'utf8');
+const arabic = (siteJs.match(/nameArabic:\s*'([^']+)'/) || [])[1];
+if (arabic) {
+  const subset = await subsetFont(readFileSync(nm('@fontsource/tajawal/files/tajawal-arabic-500-normal.woff2')), arabic + ' ', { targetFormat: 'woff2' });
+  writeFileSync(join(root, 'src/assets/fonts/tajawal-name.subset.woff2'), subset);
+  console.log(`tajawal-name.subset.woff2: ${(subset.length / 1024).toFixed(1)} KB`);
+}

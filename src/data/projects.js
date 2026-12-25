@@ -14,11 +14,22 @@ export const projectCards = [
     meta: "Take a Look",
     title: `Recent Projects
 
-Web apps and websites I have designed and built, including Route Manager, ZER06 Rental Cars and Physique 24.`,
+Web apps I have designed and built, including Route Manager, ZER06 Rental Cars and Physique 24.`,
+  },
+  {
+    modalId: "work",
+    aosDelay: "200",
+    image: image("projects/card-company-websites.webp"),
+    alt: "Company websites",
+    category: "Company Websites",
+    meta: "Take a Look",
+    title: `Company Websites
+
+Live websites I built or run for companies, including Freshqa, Anuj Tiles, RJM Tiles and Aravind Group.`,
   },
   {
     modalId: "coming",
-    aosDelay: "200",
+    aosDelay: "300",
     image: image("projects/card-college-projects.webp"),
     alt: "Earlier projects",
     category: "Earlier Projects",
@@ -70,20 +81,54 @@ Fitness tracking web app`,
 
 **Built with:** JavaScript, Supabase, Chart.js`,
     },
+  ],
+  work: [
     {
-      date: "Jul 2024",
+      date: "Mar 2026 - Present · Migration, maintenance and SEO",
+      title: `Freshqa
+Bilingual e-commerce website, Qatar`,
+      hero: { ...image("projects/freshqa-home.webp"), alt: "Freshqa website home page", lazy: true },
+      link: "https://freshqa.qa/",
+      galleryInsideDetails: true,
+      gallery: [],
+      body: `The English and Arabic online shop of Freshqa, a fresh food company in Qatar. I moved the website to new hosting, including the domain transfer, DNS, SSL, company email and online payments, then tested checkout end to end. I now edit, add to and maintain the site, and I am working on its SEO with LocalBusiness schema, Google Search Console and on-page improvements.
+
+**Built with:** WordPress, Elementor Pro, WooCommerce, Cloudflare`,
+    },
+    {
+      date: "Sep 2024 - Sep 2025 · Built from scratch",
       title: `Anuj Tiles
 Company website for a tile brand`,
-      hero: { ...image("projects/anuj-tiles-1.webp"), alt: "Anuj Tiles home page", lazy: true },
-      link: "https://anujtiles.netlify.app/",
+      hero: { ...image("projects/anuj-tiles-1.webp"), alt: "Anuj Tiles website home page", lazy: true },
+      link: "https://www.anujtiles.com/",
       galleryInsideDetails: true,
       gallery: [
         { ...image("projects/anuj-tiles-2.webp"), alt: "Anuj Tiles website page" },
         { ...image("projects/anuj-tiles-3.webp"), alt: "Anuj Tiles website page" },
       ],
-      body: `A website for a tile company, with pages for the company profile, a product catalogue, a blog, branch locations and customer inquiries. It includes smooth scroll animations, a custom cursor and a back-to-top button, and uses Bootstrap for a responsive layout.
+      body: `The website of Anuj Tiles, the tile brand of Aravind Ceramics. I built it from scratch and handled everything from design and content to SEO: the company profile, a product catalogue, a blog, branch locations and customer inquiries, with a responsive layout and smooth scroll animations.
 
-**Built with:** HTML, CSS, JavaScript, Bootstrap, Git`,
+**Built with:** HTML, CSS, JavaScript, Bootstrap`,
+    },
+    {
+      date: "Sep 2024 - Sep 2025 · Built from scratch",
+      title: `RJM Tiles
+Tile company website, Tamil Nadu`,
+      hero: { ...image("projects/rjm-tiles-home.webp"), alt: "RJM Tiles website home page", lazy: true },
+      link: "https://www.rjmtiles.com/",
+      galleryInsideDetails: true,
+      gallery: [],
+      body: `The website of RJM Tiles, a maker of vitrified, parking and decorative tiles in Tamil Nadu. I built it from scratch, including the design, content and SEO, with pages for the company, the product catalogue, highlights, customer reviews and contact.`,
+    },
+    {
+      date: "Sep 2024 - Sep 2025 · Built from scratch",
+      title: `Aravind Group of Companies
+Corporate group website`,
+      hero: { ...image("projects/aravind-group-home.webp"), alt: "Aravind Group of Companies website home page", lazy: true },
+      link: "https://aravindceramics.com/",
+      galleryInsideDetails: true,
+      gallery: [],
+      body: `The corporate website of Aravind Group of Companies, presenting the group's brands, including Anuj Tiles, Healthware, Niagara and Stout, along with its history, services and contact details. I built it from scratch, including the design, content and SEO.`,
     },
   ],
   coming: [

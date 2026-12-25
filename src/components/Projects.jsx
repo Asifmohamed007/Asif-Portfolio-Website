@@ -25,7 +25,7 @@ export default function Projects() {
               key={card.modalId}
               {...AOS}
               data-aos-delay={card.aosDelay}
-              className="col-lg-6 col-xl-6 mt--30 col-md-6 col-sm-12 col-12 mt--30"
+              className="col-lg-6 col-xl-4 mt--30 col-md-6 col-sm-12 col-12"
             >
               <div className="rn-blog" data-bs-toggle="modal" data-bs-target={`#${card.modalId}`}>
                 <div className="inner">
@@ -43,9 +43,9 @@ export default function Projects() {
                         <span>{card.meta}</span>
                       </div>
                     </div>
-                    <h4 className="title">
+                    <h3 className="title h4">
                       <a href={`#${card.modalId}`} onClick={stay}><RichText text={card.title} /></a>
-                    </h4>
+                    </h3>
                   </div>
                 </div>
               </div>
