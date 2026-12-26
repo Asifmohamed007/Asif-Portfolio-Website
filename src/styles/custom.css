@@ -1,24 +1,29 @@
 /* ---- Preloader (was an inline <style> inside document.write) ---- */
-#preloader { position: fixed; width: 100%; height: 100%; background: linear-gradient(145deg, #1e2024, #23272b); display: flex; justify-content: center; align-items: center; flex-direction: column; z-index: 9999; font-family: "Courier New", monospace; color: #ff014f; overflow: hidden; }
-.code-box { font-size: 1.2rem; background: rgba(30, 32, 36, 0.9); padding: 20px 30px; border-radius: 10px; border: 1px solid #ff014f; box-shadow: 0 0 25px rgba(255, 1, 79, 0.7); animation: glow 1.5s infinite alternate; max-width: 90%; text-align: left; }
-.code-line { display: block; white-space: nowrap; overflow: hidden; border-right: 2px solid #ff014f; opacity: 0; width: 0; animation: typing 2s steps(20) forwards, blink 0.7s infinite; }
-.keyword { color: white; }
-.var { color: #00ffcc; }
-.grid-overlay { position: absolute; width: 100%; height: 100%; background: linear-gradient(to right, rgba(255, 1, 79, 0.1) 1px, transparent 1px), linear-gradient(to bottom, rgba(255, 1, 79, 0.1) 1px, transparent 1px); background-size: 40px 40px; animation: grid-move 4s linear infinite; }
-@keyframes typing { 0% { width: 0; opacity: 1; } 100% { width: 100%; opacity: 1; } }
-@keyframes blink { 50% { border-color: transparent; } }
-@keyframes glow { 0% { box-shadow: 0 0 20px rgba(255, 1, 79, 0.7); } 100% { box-shadow: 0 0 30px rgba(255, 1, 79, 1); } }
-@keyframes grid-move { 0% { background-position: 0 0; } 100% { background-position: 40px 40px; } }
-.code-line:nth-child(1) { animation-delay: 0.2s; }
-.code-line:nth-child(2) { animation-delay: 0.6s; }
-.code-line:nth-child(3) { animation-delay: 1s; }
-.code-line:nth-child(4) { animation-delay: 1.4s; }
-.code-line:nth-child(5) { animation-delay: 1.8s; }
-.code-line:nth-child(6) { animation-delay: 2.2s; }
-.code-line:nth-child(7) { animation-delay: 2.6s; }
-#preloader:hover .code-box { box-shadow: 0 0 40px rgba(255, 1, 79, 1); border-color: #00ffcc; transform: scale(1.05); transition: all 0.3s ease-in-out; }
-@media (max-width: 768px) { .code-box { font-size: 1rem; padding: 15px 20px; } }
-@media (max-width: 480px) { .code-box { font-size: 0.9rem; padding: 10px 15px; } }
+#preloader { position: fixed; inset: 0; width: 100%; height: 100%; background: radial-gradient(ellipse 60% 50% at 50% 50%, rgba(255, 1, 79, 0.08), rgba(255, 1, 79, 0) 70%), linear-gradient(145deg, #1e2024, #23272b);
+  display: flex; justify-content: center; align-items: center; z-index: 9999; font-family: "Courier New", monospace; overflow: hidden; transition: opacity 0.35s ease;
+  animation: preloader-failsafe 0.4s ease 6s forwards; /* backup: never block the page, even if a script fails */ }
+@keyframes preloader-failsafe { to { opacity: 0; visibility: hidden; pointer-events: none; } }
+.grid-overlay { position: absolute; inset: 0; background: linear-gradient(to right, rgba(255, 1, 79, 0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(255, 1, 79, 0.05) 1px, transparent 1px); background-size: 40px 40px;
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 20%, transparent 70%); mask-image: radial-gradient(ellipse at center, #000 20%, transparent 70%); }
+.code-box { position: relative; font-size: 1.05rem; line-height: 1.9; padding: 22px 28px 26px; border-radius: 12px; max-width: 92%; text-align: left;
+  background: rgba(30, 32, 36, 0.92); border: 1px solid rgba(255, 1, 79, 0.35); box-shadow: 0 0 30px rgba(255, 1, 79, 0.18), 0 20px 50px rgba(0, 0, 0, 0.45); }
+.code-line { display: block; white-space: nowrap; color: #c4cfde; clip-path: inset(0 100% 0 0); animation: code-type 0.42s steps(24, end) forwards; }
+.code-line:nth-child(2) { animation-delay: 0.35s; }
+.code-line:nth-child(2)::after { content: ""; display: inline-block; width: 8px; height: 1.05em; margin-left: 4px; vertical-align: -0.15em; background: #ff014f; box-shadow: 0 0 6px rgba(255, 1, 79, 0.7); animation: caret-blink 0.9s steps(1) infinite; }
+@keyframes caret-blink { 50% { opacity: 0; } }
+.code-line .keyword { color: #ff4a7d; }
+.code-line .var { color: #ffffff; }
+.code-line .op { color: #878e99; }
+.code-line .str { color: #c4cfde; }
+.loader-bar { position: absolute; left: 28px; right: 28px; bottom: 12px; height: 2px; border-radius: 2px; background: rgba(255, 255, 255, 0.06); overflow: hidden; }
+.loader-bar span { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, #ff014f, #ff4a7d); box-shadow: 0 0 8px rgba(255, 1, 79, 0.6); transform: scaleX(0); transform-origin: left; animation: loader-fill 0.8s ease-out forwards; }
+#preloader.is-done .loader-bar span { animation: loader-finish 0.25s ease-out forwards; }
+@keyframes loader-finish { from { transform: scaleX(0.85); } to { transform: scaleX(1); } }
+@keyframes code-type { to { clip-path: inset(0 0 0 0); } }
+@keyframes loader-fill { to { transform: scaleX(0.85); } }
+@media (min-width: 1600px) { .code-box { font-size: 1.25rem; padding: 26px 34px 30px; } .loader-bar { left: 34px; right: 34px; } }
+@media (max-width: 480px) { .code-box { font-size: 0.82rem; padding: 18px 20px 22px; } .loader-bar { left: 20px; right: 20px; } }
+@media (prefers-reduced-motion: reduce) { .code-line { animation: none !important; clip-path: none; } .code-line::after { animation: none !important; } .loader-bar span { animation: none; transform: none; } }
 
 /* ---- WhatsApp icon (was an inline <style> in the contact section) ---- */
 .whatsapp-icon { display: inline-block; color: #c9c8c8; font-size: 22px; transition: color 0.3s ease; }
