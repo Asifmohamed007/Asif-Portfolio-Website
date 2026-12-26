@@ -54,7 +54,7 @@ export default function Resume({ children }) {
         <div className="row">
           <div className="col-lg-12">
             <div className="section-title text-center" data-aos="fade-up" data-aos-duration="500" data-aos-once="true" data-aos-delay="100">
-              <span className="subtitle">Experience and Skills</span>
+              <span className="subtitle"><span className="sec-num">03</span>Experience and Skills</span>
               <h2 className="title">My Resume</h2>
               <div className="resume-actions">
                 <a className="rn-btn" href={person.resume} target="_blank" rel="noopener">

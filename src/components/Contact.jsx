@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import Icon from './Icon.jsx';
 import Img from './Img.jsx';
-import { contactImage, person, social } from '../data/site.js';
+import { SocialRow } from './SocialLinks.jsx';
+import { contactImage, person } from '../data/site.js';
 
 const NBSP = '\u00A0';
 const FORM_NAME = 'contact';
@@ -101,7 +102,7 @@ export default function Contact() {
         <div className="row">
           <div className="col-lg-12">
             <div className="section-title text-center" data-aos="fade-up" data-aos-duration="500" data-aos-once="true" data-aos-delay="100">
-              <span className="subtitle">Contact</span>
+              <span className="subtitle"><span className="sec-num">05</span>Contact</span>
               <h2 className="title">Get in touch with me</h2>
             </div>
           </div>
@@ -127,10 +128,7 @@ export default function Contact() {
               <div className="social-area">
                 <div className="name">YOU CAN FIND ME IN</div>
                 <div className="social-icone">
-                  <a href={social.instagram} aria-label="Instagram profile"><Icon name="instagram" /></a>{' '}
-                  <a href={social.linkedin} aria-label="LinkedIn profile"><Icon name="linkedin" /></a>{' '}
-                  <a href={social.github} aria-label="GitHub profile"><Icon name="github" /></a>{' '}
-                  <a href={social.whatsapp} className="whatsapp-icon" aria-label="Chat on WhatsApp"><i className="fab fa-whatsapp" aria-hidden="true"></i></a>
+                  <SocialRow />
                 </div>
               </div>
             </div>

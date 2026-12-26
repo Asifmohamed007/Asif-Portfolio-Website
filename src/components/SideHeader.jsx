@@ -1,6 +1,6 @@
 import Icon from './Icon.jsx';
 import Img from './Img.jsx';
-import { SocialListItem } from './SocialLinks.jsx';
+import { SocialListItems } from './SocialLinks.jsx';
 import useScrollSpy from '../hooks/useScrollSpy.js';
 import { logos, navItems } from '../data/site.js';
 
@@ -36,9 +36,7 @@ export default function SideHeader() {
           <div className="social-share-style-1">
             <span className="title">You Can Find Me In</span>
             <ul className="social-share d-flex liststyle">
-              <SocialListItem network="linkedin" svgClass="feather feather-linkedin" />
-              <SocialListItem network="instagram" svgClass="feather feather-linkedin" />
-              <SocialListItem network="github" svgClass="feather feather-github" />
+              <SocialListItems />
             </ul>
           </div>
         </div>

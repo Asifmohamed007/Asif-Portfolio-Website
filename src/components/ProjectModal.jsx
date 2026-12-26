@@ -25,12 +25,25 @@ function Entry({ project }) {
         <span className="date">{project.date}</span>
         <h2 className="title"><RichText text={project.title} /></h2>
         <Img image={project.hero} alt={project.hero.alt} className="img-fluid modal-feat-img" lazy={project.hero.lazy} />
+        {project.role && <p className="project-role"><strong>My role:</strong> {project.role}</p>}
         <p><RichText text={project.body} /></p>
-        {project.link && (
+        {project.tags?.length > 0 && (
+          <ul className="project-tags" aria-label="Built with">
+            {project.tags.map((t) => <li key={t}>{t}</li>)}
+          </ul>
+        )}
+        {(project.link || project.caseStudy) && (
           <div className="project-link">
-            <a className="rn-btn" href={project.link} target="_blank" rel="noopener">
-              <span>VIEW LIVE PROJECT</span><Icon name="external-link" />
-            </a>
+            {project.caseStudy && (
+              <a className="rn-btn" href={project.caseStudy}>
+                <span>READ CASE STUDY</span><Icon name="file-text" />
+              </a>
+            )}
+            {project.link && (
+              <a className="rn-btn" href={project.link} target="_blank" rel="noopener">
+                <span>VIEW LIVE PROJECT</span><Icon name="external-link" />
+              </a>
+            )}
           </div>
         )}
         {project.galleryInsideDetails && <Gallery images={project.gallery} />}

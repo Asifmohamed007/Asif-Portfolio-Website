@@ -1,6 +1,8 @@
 import Img from './Img.jsx';
 import RichText from './RichText.jsx';
+import Icon from './Icon.jsx';
 import { projectCards } from '../data/projects.js';
+import { caseStudies } from '../data/caseStudies.js';
 
 const AOS = { 'data-aos': 'fade-up', 'data-aos-duration': '500', 'data-aos-once': 'true' };
 
@@ -14,7 +16,7 @@ export default function Projects() {
         <div className="row">
           <div className="col-lg-12">
             <div {...AOS} data-aos-delay="100" className="section-title text-center">
-              <span className="subtitle">Selected work</span>
+              <span className="subtitle"><span className="sec-num">04</span>Selected work</span>
               <h2 className="title">My Projects</h2>
             </div>
           </div>
@@ -51,6 +53,25 @@ export default function Projects() {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="case-studies" {...AOS}>
+          <h3 className="case-studies-title">Case studies</h3>
+          <div className="row row--25">
+            {caseStudies.map((c) => (
+              <div className="col-lg-6 col-12 mt--30" key={c.slug}>
+                <a className="cs-teaser" href={`/work/${c.slug}/`}>
+                  <span className="cs-teaser-img"><Img image={c.hero} alt="" /></span>
+                  <span className="cs-teaser-body">
+                    <span className="cs-teaser-kicker">{c.kicker.replace('Case study · ', '')}</span>
+                    <strong>{c.title}</strong>
+                    <span className="cs-teaser-text">{c.headline}</span>
+                    <span className="cs-teaser-more">Read case study <Icon name="arrow-right" /></span>
+                  </span>
+                </a>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </div>

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import Icon from './Icon.jsx';
 import Img from './Img.jsx';
-import { SocialListItem } from './SocialLinks.jsx';
+import { SocialListItems } from './SocialLinks.jsx';
 import useScrollSpy from '../hooks/useScrollSpy.js';
 import { logos, navItems } from '../data/site.js';
 
@@ -62,7 +62,7 @@ export default function MobileNav() {
           <div className="menu-top">
             <div className="menu-header">
               <a className="logo" href="/" aria-label="Asif Mohamed - home">
-                <Img image={logos.small} alt="Asif Mohamed Mohideen" />
+                <span className="avatar-ring avatar-ring--menu"><Img image={logos.large} alt="Asif Mohamed Mohideen" /></span>
               </a>
               <div className="close-button">
                 <button type="button" className="close-menu-activation close" aria-label="Close menu" onClick={() => setOpen(false)}>
@@ -87,9 +87,7 @@ export default function MobileNav() {
               ))}
             </ul>
             <ul className="social-share d-flex liststyle">
-              <SocialListItem network="instagram" svgClass="feather feather-linkedin" />
-              <SocialListItem network="linkedin" svgClass="feather feather-github" />
-              <SocialListItem network="github" svgClass="feather feather-github" />
+              <SocialListItems />
             </ul>
           </div>
         </div>

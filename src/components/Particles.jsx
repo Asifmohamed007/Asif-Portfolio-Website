@@ -22,7 +22,7 @@ const CONFIG = {
       remove: { particles_nb: 2 },
     },
   },
-  retina_detect: true,
+  retina_detect: false,
 };
 
 let loading;
@@ -38,18 +38,40 @@ function loadScript(src) {
   return loading;
 }
 
+/** Pause the animation (it stops after the current frame) or start it again. */
+function setRunning(run) {
+  const p = window.pJSDom && window.pJSDom[0] && window.pJSDom[0].pJS;
+  if (!p || p.particles.move.enable === run) return;
+  p.particles.move.enable = run;
+  if (run) p.fn.vendors.draw();
+}
+
 /**
  * The floating dots in the hero. particles.js (24 KB) is only downloaded after the
- * page has finished loading, so it never delays the first paint.
+ * page has finished loading, so it never delays the first paint. The animation only
+ * runs while the hero is on screen and the tab is visible, so scrolling the rest of
+ * the page stays smooth.
  */
 export default function Particles() {
   useEffect(() => {
     let cancelled = false;
+    let heroVisible = true;
+    let io;
+    const update = () => setRunning(heroVisible && !document.hidden);
     const start = () => {
       const idle = window.requestIdleCallback || ((cb) => setTimeout(cb, 1));
       idle(() => {
         loadScript('/vendor/particles.min.js')
-          .then(() => { if (!cancelled) window.particlesJS('particles-js', CONFIG); })
+          .then(() => {
+            if (cancelled) return;
+            window.particlesJS('particles-js', CONFIG);
+            const hero = document.getElementById('home');
+            if (hero && 'IntersectionObserver' in window) {
+              io = new IntersectionObserver(([e]) => { heroVisible = e.isIntersecting; update(); });
+              io.observe(hero);
+            }
+            document.addEventListener('visibilitychange', update);
+          })
           .catch(() => {});
       });
     };
@@ -57,6 +79,8 @@ export default function Particles() {
     else window.addEventListener('load', start, { once: true });
     return () => {
       cancelled = true;
+      if (io) io.disconnect();
+      document.removeEventListener('visibilitychange', update);
       window.removeEventListener('load', start);
       (window.pJSDom || []).splice(0).forEach((p) => p.pJS.fn.vendors.destroypJS());
     };

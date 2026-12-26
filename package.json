@@ -10,7 +10,6 @@
     "optimize-images": "node scripts/optimize-images.mjs"
   },
   "dependencies": {
-    "aos": "^2.3.4",
     "bootstrap": "^5.0.2",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"

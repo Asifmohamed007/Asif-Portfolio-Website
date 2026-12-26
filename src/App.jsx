@@ -3,6 +3,8 @@ import SideHeader from './components/SideHeader.jsx';
 import MobileNav from './components/MobileNav.jsx';
 import Hero from './components/Hero.jsx';
 import About from './components/About.jsx';
+import Services from './components/Services.jsx';
+import TechStrip from './components/TechStrip.jsx';
 import Resume from './components/Resume.jsx';
 import Projects from './components/Projects.jsx';
 import Contact from './components/Contact.jsx';
@@ -27,7 +29,9 @@ export default function App() {
       <MobileNav />
       <main className="page-wrapper-two">
         <Hero />
+        <TechStrip />
         <About />
+        <Services />
         <Resume>
           <Projects />
           <Contact />

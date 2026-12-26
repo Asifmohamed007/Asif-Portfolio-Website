@@ -30,7 +30,15 @@ function AnimatedHeadline({ words }) {
     };
     const width = (el) => el.getBoundingClientRect().width;
 
+    // Only animate while the headline is on screen (saves work while scrolling the page).
+    let onScreen = true;
+    const io = 'IntersectionObserver' in window
+      ? new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; })
+      : null;
+    if (io) io.observe(wrapper);
+
     const cycle = () => {
+      if (!onScreen) { timer = setTimeout(cycle, 500); return; }
       const current = items.find((b) => b.classList.contains('is-visible')) || items[0];
       const next = items[(items.indexOf(current) + 1) % items.length];
       tween(2, () => {
@@ -42,7 +50,7 @@ function AnimatedHeadline({ words }) {
 
     wrapper.style.width = `${width(wrapper) + 10}px`;
     timer = setTimeout(cycle, START_DELAY);
-    return () => { cancelAnimationFrame(raf); clearTimeout(timer); };
+    return () => { cancelAnimationFrame(raf); clearTimeout(timer); if (io) io.disconnect(); };
   }, []);
 
   return (

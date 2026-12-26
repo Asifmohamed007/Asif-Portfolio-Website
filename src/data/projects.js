@@ -51,9 +51,10 @@ Web app for delivery routes`,
       gallery: [],
       body: `A web app that replaces printed route sheets for delivery drivers. It has an admin dashboard and an offline mobile driver app, with live progress tracking, expiry-date control, and Excel and Google Sheets export.
 
-**Built with:** Next.js, React, TypeScript, Supabase
-
 The picture shows sample data.`,
+      tags: ["Next.js", "React", "TypeScript", "Supabase"],
+      role: "Design and development",
+      caseStudy: "/work/route-manager/",
     },
     {
       date: "Oct 2026",
@@ -62,9 +63,9 @@ Car rental website for the Qatar market`,
       hero: { ...image("projects/zer06-home.webp"), alt: "ZER06 Rental Cars home page", lazy: true },
       galleryInsideDetails: true,
       gallery: [],
-      body: `A car rental website for the Qatar market, with vehicle pages, online booking requests, WhatsApp inquiries and an admin panel to manage vehicles, bookings and inquiries.
-
-**Built with:** Next.js, TypeScript, PostgreSQL, Tailwind CSS`,
+      body: `A car rental website for the Qatar market, with vehicle pages, online booking requests, WhatsApp inquiries and an admin panel to manage vehicles, bookings and inquiries.`,
+      tags: ["Next.js", "TypeScript", "PostgreSQL", "Tailwind CSS"],
+      role: "Design and development",
     },
     {
       date: "Oct 2026",
@@ -77,26 +78,27 @@ Fitness tracking web app`,
         { ...image("projects/physique24-week.webp"), alt: "Physique 24 weekly training sessions" },
         { ...image("projects/physique24-plan.webp"), alt: "Physique 24 24-week plan" },
       ],
-      body: `A multi-user fitness web app built around a 24-week training plan, with workout logging, a 70-exercise library, nutrition tracking and progress charts.
-
-**Built with:** JavaScript, Supabase, Chart.js`,
+      body: `A multi-user fitness web app built around a 24-week training plan, with workout logging, a 70-exercise library, nutrition tracking and progress charts.`,
+      tags: ["JavaScript", "Supabase", "Chart.js"],
+      role: "Design and development",
     },
   ],
   work: [
     {
-      date: "Mar 2026 - Present · Migration, maintenance and SEO",
+      date: "Mar 2026 - Present",
       title: `Freshqa
 Bilingual e-commerce website, Qatar`,
       hero: { ...image("projects/freshqa-home.webp"), alt: "Freshqa website home page", lazy: true },
       link: "https://freshqa.qa/",
       galleryInsideDetails: true,
       gallery: [],
-      body: `The English and Arabic online shop of Freshqa, a fresh food company in Qatar. I moved the website to new hosting, including the domain transfer, DNS, SSL, company email and online payments, then tested checkout end to end. I now edit, add to and maintain the site, and I am working on its SEO with LocalBusiness schema, Google Search Console and on-page improvements.
-
-**Built with:** WordPress, Elementor Pro, WooCommerce, Cloudflare`,
+      body: `The English and Arabic online shop of Freshqa, a fresh food company in Qatar. I moved the website to new hosting, including the domain transfer, DNS, SSL, company email and online payments, then tested checkout end to end. I now edit, add to and maintain the site, and I am working on its SEO with LocalBusiness schema, Google Search Console and on-page improvements.`,
+      tags: ["WordPress", "Elementor Pro", "WooCommerce", "Cloudflare"],
+      role: "Hosting migration, domain transfer, maintenance and SEO",
+      caseStudy: "/work/freshqa/",
     },
     {
-      date: "Sep 2024 - Sep 2025 · Built from scratch",
+      date: "Sep 2024 - Sep 2025",
       title: `Anuj Tiles
 Company website for a tile brand`,
       hero: { ...image("projects/anuj-tiles-1.webp"), alt: "Anuj Tiles website home page", lazy: true },
@@ -106,12 +108,12 @@ Company website for a tile brand`,
         { ...image("projects/anuj-tiles-2.webp"), alt: "Anuj Tiles website page" },
         { ...image("projects/anuj-tiles-3.webp"), alt: "Anuj Tiles website page" },
       ],
-      body: `The website of Anuj Tiles, the tile brand of Aravind Ceramics. I built it from scratch and handled everything from design and content to SEO: the company profile, a product catalogue, a blog, branch locations and customer inquiries, with a responsive layout and smooth scroll animations.
-
-**Built with:** HTML, CSS, JavaScript, Bootstrap`,
+      body: `The website of Anuj Tiles, the tile brand of Aravind Ceramics. I built it from scratch and handled everything from design and content to SEO: the company profile, a product catalogue, a blog, branch locations and customer inquiries, with a responsive layout and smooth scroll animations.`,
+      tags: ["HTML", "CSS", "JavaScript", "Bootstrap"],
+      role: "Designed and built from scratch, including content and SEO",
     },
     {
-      date: "Sep 2024 - Sep 2025 · Built from scratch",
+      date: "Sep 2024 - Sep 2025",
       title: `RJM Tiles
 Tile company website, Tamil Nadu`,
       hero: { ...image("projects/rjm-tiles-home.webp"), alt: "RJM Tiles website home page", lazy: true },
@@ -119,9 +121,11 @@ Tile company website, Tamil Nadu`,
       galleryInsideDetails: true,
       gallery: [],
       body: `The website of RJM Tiles, a maker of vitrified, parking and decorative tiles in Tamil Nadu. I built it from scratch, including the design, content and SEO, with pages for the company, the product catalogue, highlights, customer reviews and contact.`,
+      role: "Designed and built from scratch, including content and SEO",
+      tags: ["Web design", "Content", "SEO"],
     },
     {
-      date: "Sep 2024 - Sep 2025 · Built from scratch",
+      date: "Sep 2024 - Sep 2025",
       title: `Aravind Group of Companies
 Corporate group website`,
       hero: { ...image("projects/aravind-group-home.webp"), alt: "Aravind Group of Companies website home page", lazy: true },
@@ -129,6 +133,8 @@ Corporate group website`,
       galleryInsideDetails: true,
       gallery: [],
       body: `The corporate website of Aravind Group of Companies, presenting the group's brands, including Anuj Tiles, Healthware, Niagara and Stout, along with its history, services and contact details. I built it from scratch, including the design, content and SEO.`,
+      role: "Designed and built from scratch, including content and SEO",
+      tags: ["Web design", "Content", "SEO"],
     },
   ],
   coming: [
@@ -145,9 +151,8 @@ EMS-Siren Visionary`,
 
 • **Audio processing:** machine learning models recognise siren patterns such as "wail" and "yelp".
 • **Image processing:** cameras capture live traffic, and the system detects and tracks the emergency vehicle.
-• **Signal control:** an Arduino Mega controller pauses the normal light sequence for the ambulance, then resumes it once the vehicle has passed.
-
-**Built with:** Python, machine learning, image processing, Arduino`,
+• **Signal control:** an Arduino Mega controller pauses the normal light sequence for the ambulance, then resumes it once the vehicle has passed.`,
+      tags: ["Python", "Machine learning", "Image processing", "Arduino"],
     },
     {
       date: "May 2024 · Practice project",
@@ -160,9 +165,8 @@ Car rental website design`,
         { ...image("projects/gocar-hire-2.webp"), alt: "GoCar Hire website page" },
         { ...image("projects/gocar-hire-3.webp"), alt: "GoCar Hire website page" },
       ],
-      body: `A website design for a car rental company, with pages for SUVs, sedans and hatchbacks, daily prices and contact details.
-
-**Built with:** HTML, CSS, JavaScript`,
+      body: `A website design for a car rental company, with pages for SUVs, sedans and hatchbacks, daily prices and contact details.`,
+      tags: ["HTML", "CSS", "JavaScript"],
     },
     {
       date: "Mar 2024 · Practice project",
@@ -175,9 +179,8 @@ Online fashion shop homepage`,
         { ...image("projects/shopsy-2.webp"), alt: "Shopsy website page" },
         { ...image("projects/shopsy-3.webp"), alt: "Shopsy website page" },
       ],
-      body: `A homepage design for an online fashion shop, with sale banners, product sections and a light and dark mode switch.
-
-**Built with:** React`,
+      body: `A homepage design for an online fashion shop, with sale banners, product sections and a light and dark mode switch.`,
+      tags: ["React"],
     },
     {
       date: "Jan 2024 · Practice project",
@@ -190,9 +193,8 @@ Bicycle shop website design`,
         { ...image("projects/bike-bazaar-2.webp"), alt: "Bike Bazaar website page" },
         { ...image("projects/bike-bazaar-3.webp"), alt: "Bike Bazaar website page" },
       ],
-      body: `A website design for a bicycle shop, with sections for bike brands, riding styles, new arrivals and popular bikes, plus a contact form.
-
-**Built with:** HTML, CSS, JavaScript`,
+      body: `A website design for a bicycle shop, with sections for bike brands, riding styles, new arrivals and popular bikes, plus a contact form.`,
+      tags: ["HTML", "CSS", "JavaScript"],
     },
     {
       date: "Feb 2022 · College project",
@@ -204,9 +206,8 @@ Student registration web app`,
         { ...image("projects/school-registration-2.webp"), alt: "School Registration System page" },
         { ...image("projects/school-registration-3.webp"), alt: "School Registration System page" },
       ],
-      body: `A web app that makes student registration simpler, with registration forms, user authentication and a database for student, course and registration details.
-
-**Built with:** HTML, CSS, Python, Django`,
+      body: `A web app that makes student registration simpler, with registration forms, user authentication and a database for student, course and registration details.`,
+      tags: ["HTML", "CSS", "Python", "Django"],
     },
   ],
 };
